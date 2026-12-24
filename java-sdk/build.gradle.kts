@@ -1,6 +1,6 @@
 plugins {
     id("java")
-    id("org.springframework.boot") version "4.2.0"
+    id("org.springframework.boot") version "4.2.1"
     id("io.spring.dependency-management") version "1.1.7"
     checkstyle
 }
@@ -21,7 +21,7 @@ tasks.withType<Checkstyle>().configureEach {
         "base_dir" to rootDir.absolutePath.toString(),
         "cache_file" to layout.buildDirectory.file("checkstyle/cacheFile").get().asFile.absolutePath.toString()
     )
-    checkstyle.toolVersion = "10.21.4"
+    checkstyle.toolVersion = "12.3.1"
     checkstyle.configFile = file("../config/checkstyle/checkstyle.xml")
     reports {
         xml.required.set(false)
@@ -45,15 +45,15 @@ dependencies {
 
 dependencyManagement {
     dependencies {
-        dependency("org.springframework.boot:spring-boot-starter-web:4.2.0")
-        dependency("org.springframework.boot:spring-boot-configuration-processor:4.2.0")
-        dependency("org.springframework.boot:spring-boot-starter-test:4.2.0")
-        dependency("com.azure:azure-security-keyvault-secrets:4.13.1")
-        dependency("com.azure:azure-security-keyvault-keys:4.13.0")
-        dependency("com.azure:azure-security-keyvault-certificates:4.11.1")
-        dependency("com.azure:azure-identity:1.19.0")
-        dependency("com.github.nagyesta.lowkey-vault:lowkey-vault-client:7.4.30")
-        dependency("com.github.nagyesta.lowkey-vault:lowkey-vault-testcontainers:7.4.30")
+        dependency("org.springframework.boot:spring-boot-starter-web:4.2.1")
+        dependency("org.springframework.boot:spring-boot-configuration-processor:4.2.1")
+        dependency("org.springframework.boot:spring-boot-starter-test:4.2.1")
+        dependency("com.azure:azure-security-keyvault-secrets:4.13.3")
+        dependency("com.azure:azure-security-keyvault-keys:4.13.2")
+        dependency("com.azure:azure-security-keyvault-certificates:4.11.3")
+        dependency("com.azure:azure-identity:1.19.1")
+        dependency("com.github.nagyesta.lowkey-vault:lowkey-vault-client:7.4.38")
+        dependency("com.github.nagyesta.lowkey-vault:lowkey-vault-testcontainers:7.4.38")
     }
 }
 

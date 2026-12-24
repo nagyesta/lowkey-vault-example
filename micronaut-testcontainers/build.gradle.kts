@@ -20,11 +20,11 @@ dependencies {
     implementation("io.micronaut.serde:micronaut-serde-jackson")
     implementation("io.micronaut.sql:micronaut-jdbc-hikari")
     implementation("com.mysql:mysql-connector-j")
-    implementation("com.azure:azure-security-keyvault-secrets:4.13.1")
+    implementation("com.azure:azure-security-keyvault-secrets:4.13.3")
     testImplementation("org.testcontainers:testcontainers-bom:2.0.5")
     testImplementation("org.testcontainers:testcontainers-junit-jupiter:2.0.5")
     testImplementation("org.testcontainers:testcontainers-mysql:2.0.5")
-    testImplementation("com.github.nagyesta.lowkey-vault:lowkey-vault-testcontainers:7.4.30")
+    testImplementation("com.github.nagyesta.lowkey-vault:lowkey-vault-testcontainers:7.4.38")
     testRuntimeOnly("org.slf4j:slf4j-simple")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
