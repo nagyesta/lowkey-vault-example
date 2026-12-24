@@ -1,6 +1,6 @@
 plugins {
     id("java")
-    id("org.springframework.boot") version "4.2.0"
+    id("org.springframework.boot") version "4.2.1"
     id("io.spring.dependency-management") version "1.1.7"
     id("com.avast.gradle.docker-compose") version "0.17.21"
     checkstyle
@@ -22,7 +22,7 @@ tasks.withType<Checkstyle>().configureEach {
         "base_dir" to rootDir.absolutePath.toString(),
         "cache_file" to layout.buildDirectory.file("checkstyle/cacheFile").get().asFile.absolutePath.toString()
     )
-    checkstyle.toolVersion = "10.21.4"
+    checkstyle.toolVersion = "12.3.1"
     checkstyle.configFile = file("../config/checkstyle/checkstyle.xml")
     reports {
         xml.required.set(false)
